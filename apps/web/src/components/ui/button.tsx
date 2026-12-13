@@ -10,7 +10,7 @@ const buttonVariants = cva(
       variant: {
         default: 'bg-primary text-primary-foreground hover:bg-primary/90 active:scale-[0.98]',
         destructive: 'bg-destructive text-destructive-foreground hover:bg-destructive/90',
-        outline: 'border border-border bg-background hover:bg-secondary hover:text-foreground',
+        outline: 'border border-primary bg-background text-foreground hover:bg-secondary',
         secondary: 'bg-secondary text-secondary-foreground hover:bg-secondary/80',
         ghost: 'hover:bg-secondary hover:text-foreground',
         link: 'text-primary underline-offset-4 hover:underline',
@@ -26,6 +26,11 @@ const buttonVariants = cva(
         'icon-lg': 'h-11 w-11 rounded-xl',
       },
     },
+    compoundVariants: [
+      // Spec primary/secondary buttons: 44px minimum height and pill radius.
+      // Icon and small sizes are unchanged.
+      { variant: ['default', 'outline'], size: ['default', 'lg', 'xl'], className: 'min-h-[44px] rounded-full' },
+    ],
     defaultVariants: { variant: 'default', size: 'default' },
   }
 )

@@ -4,7 +4,7 @@
 
 @layer base {
   /* Apple Light design tokens (hex -> hsl):
-     primary #0071E3 · secondary #2997FF · tertiary #0066CC · neutral #1D1D1F
+     primary #3987FF · secondary #70C3FF · tertiary #317DFF · neutral #1D1D1F
      surface/background #FFFFFF · muted/border #E5E7EB · error #D92D20 */
   :root {
     /* Font families for self-hosted variable fonts (see app/layout.tsx).
@@ -30,7 +30,8 @@
     --popover: 0 0% 100%;
     --popover-foreground: 240 3% 12%;
     --primary: 216 100% 61%;
-    --primary-foreground: 0 0% 100%;
+    /* Ink text on blue buttons: white fails 4.5:1 on #3987FF (3.45:1). */
+    --primary-foreground: 240 3% 12%;
     --secondary: 240 11% 96%;
     --secondary-foreground: 240 3% 20%;
     --muted: 220 16% 96%;
@@ -61,21 +62,21 @@
     --card-foreground: 0 0% 96%;
     --popover: 240 5% 11%;
     --popover-foreground: 0 0% 96%;
-    --primary: 209 100% 58%;
-    --primary-foreground: 0 0% 100%;
+    --primary: 216 100% 61%;
+    --primary-foreground: 240 3% 12%;
     --secondary: 240 5% 16%;
     --secondary-foreground: 0 0% 85%;
     --muted: 240 5% 18%;
     --muted-foreground: 240 5% 60%;
-    --accent: 209 100% 58%;
+    --accent: 216 100% 61%;
     --accent-foreground: 0 0% 100%;
     --destructive: 4 74% 54%;
     --destructive-foreground: 0 0% 100%;
     --border: 240 5% 20%;
     --input: 240 5% 20%;
-    --ring: 209 100% 58%;
-    --accent-light: 209 100% 64%;
-    --link: 209 100% 64%;
+    --ring: 216 100% 61%;
+    --accent-light: 205 100% 72%;
+    --link: 218 100% 60%;
     --glass-opacity: 0.5;
     --glass-highlight: 0 0% 100%;
   }

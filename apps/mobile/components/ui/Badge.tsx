@@ -3,7 +3,7 @@ import { colors, radii, typography } from '../../theme/tokens'
 import type { BadgeVariant } from '../../lib/status'
 
 const VARIANT_COLORS: Record<BadgeVariant, { bg: string; fg: string }> = {
-  default:     { bg: 'rgba(0,113,227,0.12)',  fg: colors.primary },
+  default:     { bg: 'rgba(57,135,255,0.12)',  fg: colors.primary },
   secondary:   { bg: colors.secondarySurface, fg: colors.onSurface },
   muted:       { bg: colors.secondarySurface, fg: colors.mutedForeground },
   warning:     { bg: 'rgba(245,158,11,0.14)', fg: '#B45309' },

@@ -22,7 +22,8 @@ export const colors = {
   error: '#D92D20',
 
   // Derived helpers (kept consistent with the palette above)
-  primaryForeground: '#FFFFFF',
+  // Ink text on blue buttons: white fails 4.5:1 on #3987FF (3.45:1).
+  primaryForeground: '#1D1D1F',
   secondarySurface: '#F5F5F7',
   border: '#E5E7EB',
   mutedForeground: '#6B7280',
@@ -56,13 +57,16 @@ export const radii = {
  */
 const systemFont = Platform.select({ ios: undefined, default: undefined })
 
+// Spec headline-sm face. Times New Roman on iOS; Android has no such face, so it uses the serif family.
+const headlineSerif: string = Platform.select({ ios: 'Times New Roman', default: 'serif' }) ?? 'serif'
+
 type Type = TextStyle
 
 export const typography = {
   headlineDisplay: { fontFamily: systemFont, fontSize: 56, fontWeight: '700', lineHeight: 67, letterSpacing: 0 },
   headlineLg:      { fontFamily: systemFont, fontSize: 47, fontWeight: '600', lineHeight: 60, letterSpacing: -0.28 },
   headlineMd:      { fontFamily: systemFont, fontSize: 40, fontWeight: '600', lineHeight: 44, letterSpacing: 0 },
-  headlineSm:      { fontFamily: systemFont, fontSize: 33, fontWeight: '600', lineHeight: 40, letterSpacing: 0 },
+  headlineSm:      { fontFamily: headlineSerif, fontSize: 33, fontWeight: '600', lineHeight: 40, letterSpacing: 0 },
   bodyLg:          { fontFamily: systemFont, fontSize: 28, fontWeight: '400', lineHeight: 42, letterSpacing: 0.196 },
   bodyMd:          { fontFamily: systemFont, fontSize: 17, fontWeight: '400', lineHeight: 26, letterSpacing: 0 },
   bodySm:          { fontFamily: systemFont, fontSize: 14, fontWeight: '400', lineHeight: 20, letterSpacing: 0 },

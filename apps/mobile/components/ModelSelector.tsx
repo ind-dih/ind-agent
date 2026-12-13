@@ -77,7 +77,7 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: 'transparent',
   },
-  rowSelected: { backgroundColor: 'rgba(0,113,227,0.06)', borderColor: 'rgba(0,113,227,0.3)' },
+  rowSelected: { backgroundColor: 'rgba(57,135,255,0.06)', borderColor: 'rgba(57,135,255,0.3)' },
   rowBody: { flex: 1, gap: 2 },
   rowTop: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   name: { ...typography.labelMd, color: colors.onSurface },

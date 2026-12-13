@@ -49,7 +49,7 @@ const styles = StyleSheet.create({
   list: { padding: spacing.sm, gap: 10 },
   card: {},
   row: { flexDirection: 'row', alignItems: 'center', gap: 12 },
-  iconWrap: { width: 40, height: 40, borderRadius: 10, backgroundColor: 'rgba(0,113,227,0.08)', alignItems: 'center', justifyContent: 'center' },
+  iconWrap: { width: 40, height: 40, borderRadius: 10, backgroundColor: 'rgba(57,135,255,0.08)', alignItems: 'center', justifyContent: 'center' },
   title: { ...typography.labelMd, color: colors.onSurface },
   subtitle: { ...typography.bodySm, color: colors.mutedForeground, marginTop: 2 },
 })

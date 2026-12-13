@@ -136,7 +136,7 @@ const styles = StyleSheet.create({
   err: { ...typography.bodySm, color: colors.error, marginBottom: 4 },
   modelRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   modelChip: { paddingHorizontal: 12, paddingVertical: 8, borderRadius: radii.full, borderWidth: 1, borderColor: colors.border },
-  modelChipActive: { backgroundColor: 'rgba(0,113,227,0.08)', borderColor: colors.primary },
+  modelChipActive: { backgroundColor: 'rgba(57,135,255,0.08)', borderColor: colors.primary },
   modelChipText: { ...typography.labelSm, color: colors.mutedForeground },
   modelChipTextActive: { color: colors.primary },
 })

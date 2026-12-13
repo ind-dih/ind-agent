@@ -39,7 +39,8 @@ export function Button({
           style={[
             styles.label,
             variant === 'primary' && { color: colors.primaryForeground },
-            variant === 'secondary' && { color: colors.primary },
+            // Blue text on white fails contrast for the spec's secondary label; use ink.
+            variant === 'secondary' && { color: colors.onSurface },
             variant === 'link' && { color: colors.link },
           ]}
         >

@@ -169,7 +169,7 @@ const styles = StyleSheet.create({
   label: { ...typography.labelMd, color: colors.onSurface, marginTop: 12, marginBottom: 6 },
   chips: { flexDirection: 'row', gap: 8 },
   chip: { paddingHorizontal: 14, paddingVertical: 8, borderRadius: radii.full, borderWidth: 1, borderColor: colors.border },
-  chipActive: { backgroundColor: 'rgba(0,113,227,0.08)', borderColor: colors.primary },
+  chipActive: { backgroundColor: 'rgba(57,135,255,0.08)', borderColor: colors.primary },
   chipText: { ...typography.labelMd, color: colors.mutedForeground },
   chipTextActive: { color: colors.primary },
   note: { ...typography.labelSm, color: colors.mutedForeground, marginTop: 10 },

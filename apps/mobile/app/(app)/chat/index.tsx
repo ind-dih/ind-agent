@@ -349,6 +349,6 @@ const styles = StyleSheet.create({
   sheetError: { ...typography.bodySm, color: colors.error, paddingVertical: spacing.sm },
   sheetEmpty: { ...typography.bodySm, color: colors.mutedForeground, paddingVertical: spacing.sm },
   convRow: { flexDirection: 'row', alignItems: 'center', gap: 10, paddingVertical: 12, paddingHorizontal: 6, borderRadius: radii.md },
-  convRowActive: { backgroundColor: 'rgba(0,113,227,0.06)' },
+  convRowActive: { backgroundColor: 'rgba(57,135,255,0.06)' },
   convTitle: { ...typography.bodyMd, fontSize: 15, color: colors.onSurface, flex: 1 },
 })

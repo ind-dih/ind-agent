@@ -236,7 +236,7 @@ const styles = StyleSheet.create({
   bubbleText: { ...typography.bodyMd, fontSize: 15, lineHeight: 22 },
   userText: { color: colors.primaryForeground },
   asstText: { color: colors.onSurface },
-  actionCard: { gap: 8, borderColor: 'rgba(0,113,227,0.25)' },
+  actionCard: { gap: 8, borderColor: 'rgba(57,135,255,0.25)' },
   actionTop: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
   actionTitleWrap: { flexDirection: 'row', alignItems: 'center', gap: 6, flex: 1 },
   actionName: { ...typography.labelMd, color: colors.onSurface },

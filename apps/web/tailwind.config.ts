@@ -10,6 +10,8 @@ export default {
         sans: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Text"', 'var(--font-inter)', 'system-ui', 'sans-serif'],
         mono: ['var(--font-jetbrains)', 'JetBrains Mono', 'monospace'],
         serif: ['var(--font-lora)', 'Georgia', 'serif'],
+        // Spec headline-sm face. Applied only to text that uses this token.
+        'headline-sm': ['"Times New Roman"', 'Times', 'serif'],
       },
       colors: {
         background: 'hsl(var(--background))',
@@ -24,11 +26,6 @@ export default {
         border: 'hsl(var(--border))',
         input: 'hsl(var(--input))',
         ring: 'hsl(var(--ring))',
-        raven: {
-          50: '#f0f4ff', 100: '#e0eaff', 200: '#c7d7fe', 300: '#a5bbfd',
-          400: '#7c96fa', 500: '#2563eb', 600: '#1d4ed8', 700: '#1e40af',
-          800: '#1e3a8a', 900: '#1e3270', 950: '#0f172a',
-        },
         warm: {
           50: '#fafaf8', 100: '#f5f4f0', 200: '#efede6', 300: '#e8e6dc',
           400: '#d4d1c4', 500: '#b8b4a3', 600: '#8c8878', 700: '#6b6760',
@@ -39,6 +36,8 @@ export default {
         lg: 'var(--radius)',
         md: 'calc(var(--radius) - 2px)',
         sm: 'calc(var(--radius) - 4px)',
+        // Spec card/input radius. Used per component, not as a global remap.
+        'spec-sm': '4px',
       },
       animation: {
         'fade-in': 'fadeIn 0.2s ease-in-out',
