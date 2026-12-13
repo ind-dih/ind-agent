@@ -12,6 +12,15 @@
     --font-inter: 'Inter Variable', Inter, system-ui, sans-serif;
     --font-lora: 'Lora Variable', Lora, Georgia, serif;
     --font-jetbrains: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, monospace;
+    /* Apple Light hex tokens used by the sidebar (single source for those hex values on web).
+       Light-only on purpose: these are defined on :root, so they stay the same in dark mode. */
+    --al-primary: #0071E3;
+    --al-secondary: #2997FF;
+    --al-text: #1D1D1F;
+    --al-muted: #737782;
+    --al-border: #E5E7EB;
+    --al-surface: #FFFFFF;
+    --al-bg: #FFFFFF;
     --background: 0 0% 100%;
     --foreground: 240 3% 12%;
     --card: 0 0% 100%;

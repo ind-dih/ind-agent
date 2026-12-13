@@ -28,15 +28,15 @@ import { useSettingsStore } from '@/store/settings'
 import { cn, truncate } from '@/lib/utils'
 import type { Conversation, Project } from '@/types'
 
-// Apple Light design tokens
+// Apple Light design tokens. Values live in styles/globals.css (--al-*), not here.
 const AL = {
-  primary: '#0071E3',
-  secondary: '#2997FF',
-  text: '#1D1D1F',
-  muted: '#737782',
-  border: '#E5E7EB',
-  surface: '#FFFFFF',
-  bg: '#FFFFFF',
+  primary: 'var(--al-primary)',
+  secondary: 'var(--al-secondary)',
+  text: 'var(--al-text)',
+  muted: 'var(--al-muted)',
+  border: 'var(--al-border)',
+  surface: 'var(--al-surface)',
+  bg: 'var(--al-bg)',
 } as const
 
 const ICONS = {

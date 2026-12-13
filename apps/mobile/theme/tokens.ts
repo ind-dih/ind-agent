@@ -4,6 +4,10 @@ import { Platform, type TextStyle } from 'react-native'
  * Aribhumi global design tokens — the "Apple Light" system.
  * Single source of truth shared across every mobile screen so the visual
  * language matches web and desktop. Exact values from the design spec.
+ *
+ * Canonical mobile palette. The web mirror is apps/web/src/styles/globals.css
+ * (--al-* and the HSL theme tokens). These hex values are duplicated there
+ * because React Native cannot read CSS custom properties. Keep them in sync.
  */
 
 export const colors = {
