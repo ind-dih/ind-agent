@@ -11,9 +11,9 @@ import { Platform, type TextStyle } from 'react-native'
  */
 
 export const colors = {
-  primary: '#0071E3',
-  secondary: '#2997FF',
-  tertiary: '#0066CC',
+  primary: '#3987FF',
+  secondary: '#70C3FF',
+  tertiary: '#317DFF',
   neutral: '#1D1D1F',
   surface: '#FFFFFF',
   background: '#FFFFFF',
@@ -26,7 +26,7 @@ export const colors = {
   secondarySurface: '#F5F5F7',
   border: '#E5E7EB',
   mutedForeground: '#6B7280',
-  link: '#0066CC',
+  link: '#317DFF',
 } as const
 
 /** Spacing scale: 8 / 16 / 24 / 54 / 70. */
@@ -66,10 +66,10 @@ export const typography = {
   bodyLg:          { fontFamily: systemFont, fontSize: 28, fontWeight: '400', lineHeight: 42, letterSpacing: 0.196 },
   bodyMd:          { fontFamily: systemFont, fontSize: 17, fontWeight: '400', lineHeight: 26, letterSpacing: 0 },
   bodySm:          { fontFamily: systemFont, fontSize: 14, fontWeight: '400', lineHeight: 20, letterSpacing: 0 },
-  labelLg:         { fontFamily: systemFont, fontSize: 17, fontWeight: '600', lineHeight: 22, letterSpacing: 0 },
-  labelMd:         { fontFamily: systemFont, fontSize: 15, fontWeight: '500', lineHeight: 20, letterSpacing: 0 },
-  labelSm:         { fontFamily: systemFont, fontSize: 12, fontWeight: '500', lineHeight: 16, letterSpacing: 0 },
-  navLink:         { fontFamily: systemFont, fontSize: 12, fontWeight: '400', lineHeight: 14, letterSpacing: 0 },
+  labelLg:         { fontFamily: systemFont, fontSize: 17, fontWeight: '400', lineHeight: 22, letterSpacing: 0 },
+  labelMd:         { fontFamily: systemFont, fontSize: 15, fontWeight: '400', lineHeight: 20, letterSpacing: 0 },
+  labelSm:         { fontFamily: systemFont, fontSize: 12, fontWeight: '400', lineHeight: 16, letterSpacing: 0 },
+  navLink:         { fontFamily: systemFont, fontSize: 12, fontWeight: '400', lineHeight: 14.4, letterSpacing: 0 },
   iconLabel:       { fontFamily: systemFont, fontSize: 12, fontWeight: '400', lineHeight: 12, letterSpacing: 0 },
 } satisfies Record<string, Type>
 

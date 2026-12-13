@@ -14,8 +14,10 @@
     --font-jetbrains: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, monospace;
     /* Apple Light hex tokens used by the sidebar (single source for those hex values on web).
        Light-only on purpose: these are defined on :root, so they stay the same in dark mode. */
-    --al-primary: #0071E3;
-    --al-secondary: #2997FF;
+    --al-primary: #3987FF;
+    --al-secondary: #70C3FF;
+    --al-tertiary: #317DFF;
+    --al-error: #D92D20;
     --al-text: #1D1D1F;
     --al-muted: #737782;
     --al-border: #E5E7EB;
@@ -27,22 +29,22 @@
     --card-foreground: 240 3% 12%;
     --popover: 0 0% 100%;
     --popover-foreground: 240 3% 12%;
-    --primary: 210 100% 45%;
+    --primary: 216 100% 61%;
     --primary-foreground: 0 0% 100%;
     --secondary: 240 11% 96%;
     --secondary-foreground: 240 3% 20%;
     --muted: 220 16% 96%;
     --muted-foreground: 240 2% 42%;
-    --accent: 210 100% 45%;
+    --accent: 216 100% 61%;
     --accent-foreground: 0 0% 100%;
     --destructive: 4 74% 49%;
     --destructive-foreground: 0 0% 100%;
     --border: 220 13% 91%;
     --input: 220 13% 91%;
-    --ring: 210 100% 45%;
+    --ring: 216 100% 61%;
     /* Apple secondary / tertiary blues for interactive accents and links */
-    --accent-light: 209 100% 58%;
-    --link: 210 100% 40%;
+    --accent-light: 205 100% 72%;
+    --link: 218 100% 60%;
     --radius: 0.75rem;
     --sidebar-width: 260px;
     --chat-max-width: 740px;
