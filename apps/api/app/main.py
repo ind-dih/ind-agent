@@ -6,7 +6,7 @@ from sqlalchemy import text
 from .config import get_settings
 from .database import engine, Base
 from .middleware.rate_limit import RateLimitMiddleware
-from .routers import auth, chat, projects, files, memory, artifacts
+from .routers import auth, chat, projects, files, memory, artifacts, swarm
 
 settings = get_settings()
 
@@ -45,6 +45,7 @@ app.include_router(projects.router)
 app.include_router(files.router)
 app.include_router(memory.router)
 app.include_router(artifacts.router)
+app.include_router(swarm.router)
 
 
 @app.get('/api/health')

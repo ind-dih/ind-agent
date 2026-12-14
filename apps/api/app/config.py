@@ -45,6 +45,16 @@ class Settings(BaseSettings):
     # Rate limiting
     rate_limit_per_minute: int = 60
 
+    # Agent Swarm
+    swarm_max_concurrency: int = 4
+    swarm_max_workers: int = 8
+    swarm_max_active_runs_per_user: int = 3
+    swarm_worker_timeout_seconds: float = 120.0
+    swarm_run_timeout_seconds: float = 600.0
+    swarm_browser_timeout_seconds: float = 15.0
+    swarm_browser_max_bytes: int = 1_000_000
+    swarm_browser_max_pages_per_worker: int = 5
+
     @model_validator(mode='after')
     def check_production_secrets(self) -> 'Settings':
         if self.environment == 'production':
