@@ -45,6 +45,15 @@ class Settings(BaseSettings):
     # Rate limiting
     rate_limit_per_minute: int = 60
 
+    # Email (Resend) — key is server-side only, never exposed/logged
+    resend_api_key: str = ''
+    email_from: str = 'Aribhumi <accounts@mail.aribhumi.cyou>'
+    email_code_ttl_minutes: int = 10
+    email_code_max_attempts: int = 5
+    email_code_resend_cooldown_seconds: int = 60
+    email_code_max_per_hour: int = 5
+    email_require_verified: bool = False
+
     # Agent Swarm
     swarm_max_concurrency: int = 4
     swarm_max_workers: int = 8
