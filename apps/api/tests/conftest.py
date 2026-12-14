@@ -26,6 +26,8 @@ async def engine():
     import app.models.project  # noqa
     import app.models.memory  # noqa
     import app.models.artifact  # noqa
+    import app.models.swarm  # noqa
+    import app.models.email_code  # noqa
 
     from app.database import Base
     from pgvector.sqlalchemy import Vector
@@ -78,6 +80,14 @@ async def client(engine):
                 raise
 
     app.dependency_overrides[get_db] = override_get_db
+
+    # Reset the in-process rate limiter so test order cannot trip 429s.
+    stack = app.middleware_stack
+    while stack is not None:
+        store = getattr(stack, '_store', None)
+        if isinstance(store, dict):
+            store.clear()
+        stack = getattr(stack, 'app', None)
 
     async with AsyncClient(transport=ASGITransport(app=app), base_url='http://test') as ac:
         yield ac

@@ -10,6 +10,8 @@ import app.models.conversation  # noqa: registers Conversation, Message
 import app.models.project    # noqa: registers Project, ProjectFile, DocumentChunk
 import app.models.memory     # noqa: registers Memory
 import app.models.artifact   # noqa: registers Artifact
+import app.models.swarm      # noqa: registers SwarmRun/Worker/Event
+import app.models.email_code  # noqa: registers EmailCode
 
 config = context.config
 if config.config_file_name:
